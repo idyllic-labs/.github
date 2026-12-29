@@ -8,6 +8,7 @@
 
 | Product | What it does | Try it |
 |---|---|---|
+| [**Idyllic Terrarium**](https://github.com/idyllic-labs/terrarium) | Keeps each piece of work in one place, where people, agents and small programs can act on it. | [Playground](https://idylliclabs.com/projects/terrarium) |
 | [**Semantic Objects**](https://github.com/idyllic-labs/semantic-objects) | Put charts, palettes and music inside a prompt. Edit them by hand, and the instruction runs on the real data. | [Playground](https://idylliclabs.com/projects/semantic-objects) |
 | [**XJSN**](https://github.com/idyllic-labs/xjsn) | Define a small language for an AI model, check what it writes, then run it. | [Playground](https://idylliclabs.com/projects/xjsn) |
 | [**ObjectEnv**](https://github.com/idyllic-labs/objectenv) | A world of stateful objects for AI agents, with checkpoints, branches and a full log. Includes a murder mystery you can play. | [Playground](https://idylliclabs.com/projects/objectenv) |
