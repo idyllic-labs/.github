@@ -14,6 +14,7 @@
 | [**ObjectEnv**](https://github.com/idyllic-labs/objectenv) | A world of stateful objects for AI agents, with checkpoints, branches and a full log. Includes a murder mystery you can play. | [Playground](https://idylliclabs.com/projects/objectenv) |
 | [**Clarity Bear**](https://github.com/idyllic-labs/clarity-bear) | Turns a rough idea into a one-page brief by asking about whatever is still unclear. | [Playground](https://idylliclabs.com/projects/clarity-bear) |
 | [**Runpage**](https://github.com/idyllic-labs/runpage) | Write a workflow as a document. Run it, and inspect what every step could see. | [Playground](https://idylliclabs.com/projects/runpage) |
+| [**Idyllic App Builder**](https://github.com/idyllic-labs/app-builder) | Build a small AI app and see what every button starts and what comes back to the page. | [Playground](https://idylliclabs.com/projects/app-builder) |
 | [**Idyllic Mobile**](https://github.com/idyllic-labs/idyllic-mobile) | Build workflows on your phone by dragging steps into loops and conditions. | [Playground](https://idylliclabs.com/projects/idyllic-mobile) |
 | [**Peek**](https://github.com/idyllic-labs/peek) | Lets an AI narrow, count and search your data without loading it into the prompt. | [Playground](https://idylliclabs.com/projects/peek) |
 | [**Busibody Sim**](https://github.com/idyllic-labs/busibody-sim) | Runs a small business with simulated agents, so you can change what they are allowed to do and compare the results. | [Playground](https://idylliclabs.com/projects/busibody-sim) |
